@@ -72,3 +72,7 @@ To enable the 8 open-weight rival lanes in addition to the two regression baseli
 Code is licensed under the [MIT License](LICENSE).
 
 Baseline regression parameters in `regression.json` were fitted on public one-minute candle history from [Hydromancer Reservoir](https://hydromancer.xyz), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [NOTICE](NOTICE)).
+
+## Deep dive
+
+Read the full write-up on the 240-second hard commit gate, `flock` hash-chained ledger, Student-t(5) quantile-space CRPS, and the 23.1x NY session variance swing at [zainalzh.github.io/writing/forward-only-market-eval.html](https://zainalzh.github.io/writing/forward-only-market-eval.html).

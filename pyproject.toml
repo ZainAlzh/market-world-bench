@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,9 +7,31 @@ name = "market-world-bench"
 version = "0.1.0"
 description = "Live, pre-registered, tamper-evident forecasting benchmark across 58 continuous perpetual markets."
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Zain", email = "zain@cohorra.com" }]
 requires-python = ">=3.11"
+keywords = [
+  "forecasting",
+  "benchmark",
+  "time-series",
+  "probabilistic-forecasting",
+  "crps",
+  "variogram",
+  "finance",
+  "markets",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
 dependencies = [
   "numpy>=1.26",
   "scipy>=1.12",
@@ -25,7 +47,9 @@ dev = [
 mwbench = "mwbench.cli:main"
 
 [project.urls]
+Homepage = "https://github.com/ZainAlzh/market-world-bench"
 Repository = "https://github.com/ZainAlzh/market-world-bench"
+Issues = "https://github.com/ZainAlzh/market-world-bench/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
