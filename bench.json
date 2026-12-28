@@ -1,0 +1,377 @@
+{
+ "name": "market-world-bench",
+ "protocol": "0.1-shakedown",
+ "season_start": null,
+ "bar_seconds": 300,
+ "round_seconds": 7200,
+ "deadline_seconds": 240,
+ "horizons_seconds": [
+  300,
+  900,
+  1800,
+  3600,
+  7200,
+  14400,
+  86400
+ ],
+ "history_days": 28,
+ "stale_seconds": 1800,
+ "draws": 512,
+ "quantile_levels": [
+  0.001,
+  0.005,
+  0.01,
+  0.025,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4,
+  0.45,
+  0.5,
+  0.55,
+  0.6,
+  0.65,
+  0.7,
+  0.75,
+  0.8,
+  0.85,
+  0.9,
+  0.95,
+  0.975,
+  0.99,
+  0.995,
+  0.999
+ ],
+ "markets": [
+  {
+   "id": "BTC",
+   "class": "crypto"
+  },
+  {
+   "id": "ETH",
+   "class": "crypto"
+  },
+  {
+   "id": "SOL",
+   "class": "crypto"
+  },
+  {
+   "id": "HYPE",
+   "class": "crypto"
+  },
+  {
+   "id": "BNB",
+   "class": "crypto"
+  },
+  {
+   "id": "XRP",
+   "class": "crypto"
+  },
+  {
+   "id": "ZEC",
+   "class": "crypto"
+  },
+  {
+   "id": "NEAR",
+   "class": "crypto"
+  },
+  {
+   "id": "XMR",
+   "class": "crypto"
+  },
+  {
+   "id": "LIT",
+   "class": "crypto"
+  },
+  {
+   "id": "AAVE",
+   "class": "crypto"
+  },
+  {
+   "id": "DOGE",
+   "class": "crypto"
+  },
+  {
+   "id": "LINK",
+   "class": "crypto"
+  },
+  {
+   "id": "ARB",
+   "class": "crypto"
+  },
+  {
+   "id": "WLD",
+   "class": "crypto"
+  },
+  {
+   "id": "ADA",
+   "class": "crypto"
+  },
+  {
+   "id": "UNI",
+   "class": "crypto"
+  },
+  {
+   "id": "ENA",
+   "class": "crypto"
+  },
+  {
+   "id": "SUI",
+   "class": "crypto"
+  },
+  {
+   "id": "AVAX",
+   "class": "crypto"
+  },
+  {
+   "id": "LTC",
+   "class": "crypto"
+  },
+  {
+   "id": "TAO",
+   "class": "crypto"
+  },
+  {
+   "id": "CRV",
+   "class": "crypto"
+  },
+  {
+   "id": "ZRO",
+   "class": "crypto"
+  },
+  {
+   "id": "PAXG",
+   "class": "commodity"
+  },
+  {
+   "id": "PUMP",
+   "class": "crypto"
+  },
+  {
+   "id": "kPEPE",
+   "class": "crypto"
+  },
+  {
+   "id": "VVV",
+   "class": "crypto"
+  },
+  {
+   "id": "TRUMP",
+   "class": "crypto"
+  },
+  {
+   "id": "FARTCOIN",
+   "class": "crypto"
+  },
+  {
+   "id": "xyz:XYZ100",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SP500",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SOXL",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:KORU",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:EWY",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:NVDA",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:ANT",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SKHX",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SNDK",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:MU",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:DRAM",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:GOOGL",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SKHY",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:AMD",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SMSN",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:NBIS",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:AAPL",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:TSLA",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:INTC",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:META",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:MSFT",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:AMZN",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:SPCX",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:CRCL",
+   "class": "equity"
+  },
+  {
+   "id": "xyz:GOLD",
+   "class": "commodity"
+  },
+  {
+   "id": "xyz:SILVER",
+   "class": "commodity"
+  },
+  {
+   "id": "xyz:CL",
+   "class": "commodity"
+  },
+  {
+   "id": "xyz:BRENTOIL",
+   "class": "commodity"
+  }
+ ],
+ "lanes": [
+  {
+   "id": "har-x",
+   "kind": "regression",
+   "clock": false
+  },
+  {
+   "id": "har-x-clock",
+   "kind": "regression",
+   "clock": true
+  },
+  {
+   "id": "chronos-3-base-7d",
+   "kind": "rival",
+   "model": "chronos3_base",
+   "context_days": 7
+  },
+  {
+   "id": "chronos-3-base-1d",
+   "kind": "rival",
+   "model": "chronos3_base",
+   "context_days": 1
+  },
+  {
+   "id": "chronos-3-small-7d",
+   "kind": "rival",
+   "model": "chronos3_small",
+   "context_days": 7
+  },
+  {
+   "id": "chronos-3-small-1d",
+   "kind": "rival",
+   "model": "chronos3_small",
+   "context_days": 1
+  },
+  {
+   "id": "timestral-209m-7d",
+   "kind": "rival",
+   "model": "timestral_209m",
+   "context_days": 7
+  },
+  {
+   "id": "timestral-209m-1d",
+   "kind": "rival",
+   "model": "timestral_209m",
+   "context_days": 1
+  },
+  {
+   "id": "tirex-2-7d",
+   "kind": "rival",
+   "model": "tirex2",
+   "context_days": 7
+  },
+  {
+   "id": "tirex-2-1d",
+   "kind": "rival",
+   "model": "tirex2",
+   "context_days": 1
+  }
+ ],
+ "models": {
+  "chronos3_base": {
+   "kind": "chronos3",
+   "repo": "amazon/chronos-3-base",
+   "revision": "82143e8cca0640097599f53020829e66423e1f20",
+   "weights_sha256": "ff8ec0605f8fa6114fa8b9a379a016babb547c7dada91c007ac9bea7643a8ccc",
+   "config_sha256": "1ddbfda3e4cdd21e7c00868d15e23a2d4ae7ec2c6afef832cd487518b246322b",
+   "license": "Apache-2.0"
+  },
+  "chronos3_small": {
+   "kind": "chronos3",
+   "repo": "amazon/chronos-3-small",
+   "revision": "807c03969daac1d7048aa2af2b7dadcee11d4747",
+   "weights_sha256": "db823149c223b1c164acac77a93ad1878589a5ba95d89d74ca56c6f2e97dd6d4",
+   "config_sha256": "a250272645e33769f07cd73f9c4abd369c95abad4f6dc07f1481bf0f6ea8dd5b",
+   "license": "Apache-2.0"
+  },
+  "timestral_209m": {
+   "kind": "timestral",
+   "repo": "mistralai/Timestral-209M",
+   "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+   "weights_sha256": "1456effb9927e3daa8c7234f10497e3424233869245a9c72b8ecebaf7ad2b7fa",
+   "config_sha256": "1764139bb6d37ee5ff543f470495c086cfa6c373f7134fc61c7e3d844538bfd8",
+   "license": "Modified MIT (companies under $20M monthly revenue)"
+  },
+  "tirex2": {
+   "kind": "tirex2",
+   "repo": "NX-AI/TiRex-2",
+   "revision": "352636173653592b6dceb3fbeee9224ca97952a9",
+   "weights_sha256": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176",
+   "config_sha256": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+   "license": "Apache-2.0"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "rules": "bench.json",
+  "state": "./state",
+  "models": "./models",
+  "copy": null,
+  "code": "local",
+  "feed": {
+    "class": "mwbench.feeds:HyperliquidFeed",
+    "args": {
+      "history_days": 28,
+      "max_workers": 4
+    }
+  },
+  "threads": {
+    "regression": 2,
+    "chronos3_base": 4,
+    "chronos3_small": 4,
+    "timestral_209m": 4,
+    "tirex2": 4
+  },
+  "guests": []
+}

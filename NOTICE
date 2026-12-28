@@ -1,0 +1,5 @@
+Third-Party Data Attribution
+
+The frozen baseline coefficients in regression.json were fitted on public
+one-minute candle history from Hydromancer Reservoir (https://hydromancer.xyz),
+licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).

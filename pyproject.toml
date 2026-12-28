@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-world-bench"
+version = "0.1.0"
+description = "Live, pre-registered, tamper-evident forecasting benchmark across 58 continuous perpetual markets."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Zain", email = "zain@cohorra.com" }]
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.8",
+]
+
+[project.scripts]
+mwbench = "mwbench.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ZainAlzh/market-world-bench"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]
