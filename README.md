@@ -1,6 +1,12 @@
 # market-world-bench
 
-A live, forward-only forecasting benchmark across 58 continuous perpetual markets (29 crypto, 24 equities and indices, 5 commodities) with a hash-chained ledger, immutable price snapshots, pinned open-weight baselines, and strictly proper marginal and joint scoring.
+A live, forward-only forecasting benchmark across 58 continuous perpetual markets (29 crypto, 24 equities and indices, 5 commodities) with a hash-chained ledger, immutable price snapshots, pinned open-weight baselines, and strictly proper marginal and joint scoring. Paired with public forward grading at [cohorra.com/scorecard](https://cohorra.com/scorecard) ([github.com/ZainAlzh](https://github.com/ZainAlzh)).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/round-protocol-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/round-protocol-light.png">
+  <img alt="market-world-bench anti-leak forward-only even-UTC-hour round timeline, 240 second hard commit gate, and SHA-256 hash-chained ledger" src="assets/round-protocol-dark.png">
+</picture>
 
 ## Why I built this
 
@@ -15,7 +21,7 @@ Most financial ML benchmarks are backtests. Even careful backtests leak in quiet
 - **Pinned open-weight rivals:** Adapters for `Chronos-3` (Base and Small), `Timestral-209M`, and `TiRex-2` (each run with 1-day and 7-day contexts), verified file-by-file against exact Hugging Face commit revisions and SHA-256 digests (`weights_sha256` and `config_sha256`) in `bench.json` before a single forward pass runs.
 - **Immutable prices (`store.py`):** SQLite WAL bar store where the first observed close for `(market, bar_open)` is final. Later discrepancies are written to a separate `revisions` table instead of overwriting history. A feed hole (>50% of markets silent on the boundary bar) refuses the round or voids the affected outcome so stale prices never look like real moves.
 - **Tamper-evident ledger (`files.py`):** Append-only `ledger.jsonl` locked with `flock`, where every line hashes the prior line plus the SHA-256 of the rules file, input price panel, model weights, and posted `.npz` forecast. Crash-truncated lines are quarantined into `.torn-*` files and logged as a `repaired` event. Pairing the ledger with an off-host mirror (`copy` in `site.json`) catches trailing truncation too.
-- **Proper scoring (`score.py`):** Continuous Ranked Probability Score (CRPS) on 256 evenly spaced quantile draws interpolated on a Student-t(5) scale (so a model emitting 7 quantiles is not penalized against one emitting 23), paired with cross-market variogram scoring for joint co-movement and block-averaged paired t-tests to handle overlapping 24h windows. Scoring is locked behind `season_start` in `bench.json` so shakedown rounds cannot be cherry-picked.
+- **Proper scoring (`score.py`):** Continuous Ranked Probability Score (CRPS) on 256 evenly spaced quantile draws interpolated on a Student-t(5) scale (so a model emitting 7 quantiles is not penalized against one emitting 27), paired with cross-market variogram scoring for joint co-movement and block-averaged paired t-tests to handle overlapping 24h windows. Scoring is locked behind `season_start` in `bench.json` so shakedown rounds cannot be cherry-picked.
 
 ## Layout
 
